@@ -1,0 +1,6 @@
+@GRPC_CLIENT_HostAddress = http://localhost:5161
+
+GET {{GRPC_CLIENT_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
